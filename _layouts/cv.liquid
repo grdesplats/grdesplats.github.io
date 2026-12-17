@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% comment %}
+  Same as the theme's CV layout, plus a few styles that al_folio_cv 1.0.2 is missing
+  (stray bullets and lines next to the dates). Fixed upstream in al_folio_cv 1.0.3:
+  after upgrading to it, this file can be deleted.
+{% endcomment %}
+<style>
+  .cv ul.list-group { margin: 0; padding: 0; list-style: none; }
+  .cv ul.list-group > li.list-group-item { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--global-divider-color); }
+  .cv ul.list-group-flush > li.list-group-item:last-child { border-bottom: 0; }
+  .cv table.table-cv td, .cv table.table-cv th { border-top: 0; }
+  #toc-sidebar { overflow: visible; }
+</style>
+{% al_folio_cv_render %}

@@ -7,12 +7,12 @@ cv:
   sections:
     Experience:
       - company: Brooklyn College, City University of New York
-        position: Research Scholar (upcoming)
+        position: Research Scholar
         location: New York
         start_date: 2026
         end_date: 2027
         highlights:
-          - Invited by Stephen Preston. Two projects in collaboration with Theodore Drivas (Stony Brook University), on conjugate points on amenable Lie groups and on the Zeitlin model for fluids.
+          - Invited by Stephen Preston. Two projects, on conjugate points on amenable Lie groups and on the Zeitlin model for fluids.
           - Teaching mathematics courses at CUNY as an adjunct.
 
       - company: University of Amsterdam
@@ -89,9 +89,9 @@ cv:
       - label: May 2026
         details: Invited talk, Stochastics and Geometry Seminar, Delft University of Technology
       - label: "2026"
-        details: Lectures on harmonic analysis on locally compact groups, Harmonic Analysis Seminar, University of Amsterdam
+        details: Harmonic Analysis Seminar, University of Amsterdam
       - label: June 2025
-        details: Three-hour lecture on Hilbert C*-modules, Functional Analysis Seminar, Leiden University
+        details: Functional Analysis Seminar, Leiden University
 
     Projects:
       - name: Noncommutative Geometry, Radboud University
