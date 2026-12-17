@@ -23,7 +23,7 @@ I work on the connections between geometry and dynamics. My current focus is sto
 
 I am currently a Research Scholar at Brooklyn College (2026–2027), invited by [Stephen Preston](https://userhome.brooklyn.cuny.edu/Stephen.Preston/). I have two projects there: conjugate points on amenable Lie groups, and the Zeitlin model for fluids.
 
-I received my master's degree in mathematics from the University of Amsterdam in 2026. My [thesis](/publications/) on amenable connected Lie groups was supervised by [Hessel Posthuma](https://staff.fnwi.uva.nl/h.b.posthuma/) and [Erwin Luesink](https://www.uva.nl/en/profile/l/u/e.luesink/e.luesink.html). Before that I studied at Université Paris Cité, where I passed the French national _agrégation de mathématiques_.
+I received my master's degree in mathematics from the University of Amsterdam in 2026. My [thesis](/publications/) on amenable connected Lie groups was supervised by [Hessel Posthuma](https://staff.fnwi.uva.nl/h.b.posthuma/) and [Erwin Luesink](https://www.uu.nl/staff/ELuesink). Before that I studied at Université Paris Cité, where I passed the French national _agrégation de mathématiques_.
 
 I plan to pursue a PhD, and I am open to a wide range of directions in pure and applied mathematics, including PDEs, probability on groups, and random matrices.
 

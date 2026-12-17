@@ -10,7 +10,7 @@ nav_order: 2
 ## Current projects
 
 **Brownian motion on amenable connected Lie groups**<br>
-With Erwin Luesink (University of Amsterdam). We are working towards an explicit solution of the Riemannian Brownian motion on these groups, and its qualitative and quantitative properties. A paper is in preparation.
+With Erwin Luesink (Utrecht University). We are working towards an explicit solution of the Riemannian Brownian motion on these groups, and its qualitative and quantitative properties. A paper is in preparation.
 {: .mb-4}
 
 **Conjugate points on amenable Lie groups**<br>
