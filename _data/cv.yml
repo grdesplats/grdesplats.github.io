@@ -93,19 +93,6 @@ cv:
       - label: June 2025
         details: Functional Analysis Seminar, Leiden University
 
-    Projects:
-      - name: Noncommutative Geometry, Radboud University
-        date: 2025
-        summary: "Connes' spectral distance vs. the Wasserstein distance in the noncommutative setting. Supervisor: Walter van Suijlekom. Grade: 8.5/10."
-
-      - name: Random Dynamical Systems, University of Amsterdam
-        date: 2025
-        summary: "Transition from synchronization to chaos for random circle endomorphisms. Supervisor: Ale Jan Homburg. Grade: 9/10."
-
-      - name: Optimal Transport, Université Paris Cité
-        date: 2023
-        summary: "Fourier-analytic proof of the Ajtai–Komlós–Tusnády matching theorem in dimension 2, with Python simulations. Supervisor: Nathael Gozlan. Grade: 17.5/20."
-
     Languages:
       - name: French
         summary: native
